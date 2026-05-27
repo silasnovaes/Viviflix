@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: viviflix-api
+  profiles:
+    active: dev
+  cloud:
+    openfeign:
+      client:
+        config:
+          brasilapi:
+            url: "https://brasilapi.com.br/api"
+            loggerLevel: basic

@@ -1,0 +1,39 @@
+/* ==========================================================================
+   #SETTINGS - DESIGN TOKENS (VIVIFLIX)
+   ==========================================================================
+   Variáveis globais absolutas, tipografia clamp e esquema de cores base.
+   ========================================================================== */
+
+:root {
+  /* LIGHT MODE (Cinematic Elegance) - Padrão */
+  --color-bg-base: #F8F6F0;
+  --color-surface-elevated: #FFFFFF;
+  --color-text-matrix: #1A1A1A;
+  --color-text-secondary: #666666;
+  --color-cta-primary: #822659;
+  --color-feedback-interactive: #004D61;
+  --color-feedback-borders: #004D61; /* Fallback light para borders */
+
+  /* TIPOGRAFIA MATEMÁTICA (Inter) */
+  --font-family-base: 'Inter', sans-serif;
+  --font-size-sm: clamp(0.80rem, 0.17vw + 0.76rem, 0.89rem);
+  --font-size-base: clamp(1.00rem, 0.34vw + 0.91rem, 1.19rem);
+  --font-size-md: clamp(1.25rem, 0.61vw + 1.10rem, 1.58rem);
+  --font-size-lg: clamp(1.56rem, 1.00vw + 1.31rem, 2.11rem);
+  --font-size-xl: clamp(1.95rem, 1.56vw + 1.56rem, 2.81rem);
+  --font-size-hero: clamp(2.44rem, 2.38vw + 1.85rem, 3.75rem);
+}
+
+/* DARK MODE (Cinematic Night) via Media Query preferencial */
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Fundo Base - Proibido uso de #000000 puro para suprimir Halation Effect */
+    --color-bg-base: #121212;
+    --color-surface-elevated: #1C1C1C;
+    --color-surface-interactive: #2B2B2E; /* Exclusivo Dark Mode */
+    --color-text-matrix: #E0E0E0;
+    --color-text-secondary: #B0B0B0;
+    --color-cta-primary: #DAA520;
+    --color-feedback-borders: #00FF85;
+  }
+}
